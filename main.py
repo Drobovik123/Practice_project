@@ -3,13 +3,14 @@ id = 0
 
 
 class Notification:
-    def __init__(self, user_id, message, send_at):
+    def __init__(self, user_id, message, send_at, priority):
         global id
         id += 1
         self.id = id
         self.user_id = user_id
         self.message = message
         self.send_at = send_at
+        self.priority = priority
 
     def get_info(self):
         d = dict()
